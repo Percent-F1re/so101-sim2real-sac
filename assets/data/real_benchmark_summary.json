@@ -1,0 +1,1015 @@
+{
+  "nominal": {
+    "suite_key": "nominal",
+    "suite_label": "Nominal Baseline",
+    "groups": [
+      "dls_g1",
+      "dls_g2",
+      "dls_g3",
+      "qp_g1",
+      "qp_g2",
+      "qp_g3",
+      "qp_g4",
+      "qp_g5"
+    ],
+    "controllers": {
+      "dls": {
+        "schema": "so101_v355_batch_summary",
+        "group_name": "nominal_dls",
+        "controllers": [
+          "dls"
+        ],
+        "total_trials": 20,
+        "visual_success_count": 19,
+        "visual_success_rate": 0.95,
+        "human_success_count": 19,
+        "human_success_rate": 0.95,
+        "returned_home_count": 20,
+        "returned_home_rate": 1.0,
+        "milestones": {
+          "grasp_started": 20,
+          "lift": 20,
+          "transfer": 20,
+          "release_proxy": 19,
+          "place": 19
+        },
+        "place_xy_error_mm_all": {
+          "count": 20,
+          "mean": 8.522,
+          "std": 18.925,
+          "median": 4.055,
+          "min": 2.47,
+          "max": 90.84
+        },
+        "place_xy_error_mm_success": {
+          "count": 19,
+          "mean": 4.19,
+          "std": 1.265,
+          "median": 3.98,
+          "min": 2.47,
+          "max": 8.15
+        },
+        "home_error_mm": {
+          "count": 20,
+          "mean": 2.087,
+          "std": 1.854,
+          "median": 1.34,
+          "min": 0.5,
+          "max": 7.02
+        },
+        "policy_cycles_success": {
+          "count": 19,
+          "mean": 157.789,
+          "std": 60.892,
+          "median": 147.0,
+          "min": 128.0,
+          "max": 413.0
+        },
+        "episode_duration_s_success": {
+          "count": 19,
+          "mean": 19.189,
+          "std": 7.674,
+          "median": 18.04,
+          "min": 15.07,
+          "max": 51.19
+        },
+        "qp_max_ms": null,
+        "max_temp_c": 49,
+        "min_voltage_dv": 40
+      },
+      "qp": {
+        "schema": "so101_v355_batch_summary",
+        "group_name": "nominal_qp",
+        "controllers": [
+          "qp"
+        ],
+        "total_trials": 20,
+        "visual_success_count": 20,
+        "visual_success_rate": 1.0,
+        "human_success_count": 20,
+        "human_success_rate": 1.0,
+        "returned_home_count": 20,
+        "returned_home_rate": 1.0,
+        "milestones": {
+          "grasp_started": 20,
+          "lift": 20,
+          "transfer": 20,
+          "release_proxy": 20,
+          "place": 20
+        },
+        "place_xy_error_mm_all": {
+          "count": 20,
+          "mean": 5.059,
+          "std": 2.42,
+          "median": 4.825,
+          "min": 1.55,
+          "max": 11.67
+        },
+        "place_xy_error_mm_success": {
+          "count": 20,
+          "mean": 5.059,
+          "std": 2.42,
+          "median": 4.825,
+          "min": 1.55,
+          "max": 11.67
+        },
+        "home_error_mm": {
+          "count": 20,
+          "mean": 1.471,
+          "std": 0.588,
+          "median": 1.275,
+          "min": 0.3,
+          "max": 2.6
+        },
+        "policy_cycles_success": {
+          "count": 20,
+          "mean": 133.4,
+          "std": 8.429,
+          "median": 133.5,
+          "min": 121.0,
+          "max": 146.0
+        },
+        "episode_duration_s_success": {
+          "count": 20,
+          "mean": 16.194,
+          "std": 1.313,
+          "median": 16.54,
+          "min": 14.33,
+          "max": 19.04
+        },
+        "qp_max_ms": {
+          "count": 20,
+          "mean": 1.322,
+          "std": 0.504,
+          "median": 1.126,
+          "min": 0.909,
+          "max": 2.878
+        },
+        "max_temp_c": 46,
+        "min_voltage_dv": 40
+      }
+    }
+  },
+  "01_target_xy": {
+    "suite_key": "01_target_xy",
+    "suite_label": "Target XY Shift",
+    "groups": [
+      "dls_target_xy",
+      "qp_target_xy"
+    ],
+    "controllers": {
+      "dls": {
+        "schema": "so101_v355_batch_summary",
+        "group_name": "01_target_xy_dls",
+        "controllers": [
+          "dls"
+        ],
+        "total_trials": 5,
+        "visual_success_count": 5,
+        "visual_success_rate": 1.0,
+        "human_success_count": 5,
+        "human_success_rate": 1.0,
+        "returned_home_count": 5,
+        "returned_home_rate": 1.0,
+        "milestones": {
+          "grasp_started": 5,
+          "lift": 5,
+          "transfer": 5,
+          "release_proxy": 5,
+          "place": 5
+        },
+        "place_xy_error_mm_all": {
+          "count": 5,
+          "mean": 3.914,
+          "std": 1.692,
+          "median": 4.67,
+          "min": 0.78,
+          "max": 5.71
+        },
+        "place_xy_error_mm_success": {
+          "count": 5,
+          "mean": 3.914,
+          "std": 1.692,
+          "median": 4.67,
+          "min": 0.78,
+          "max": 5.71
+        },
+        "home_error_mm": {
+          "count": 5,
+          "mean": 1.326,
+          "std": 0.327,
+          "median": 1.37,
+          "min": 0.8,
+          "max": 1.72
+        },
+        "policy_cycles_success": {
+          "count": 5,
+          "mean": 135.8,
+          "std": 10.303,
+          "median": 135.0,
+          "min": 125.0,
+          "max": 154.0
+        },
+        "episode_duration_s_success": {
+          "count": 5,
+          "mean": 16.786,
+          "std": 1.286,
+          "median": 16.68,
+          "min": 15.41,
+          "max": 19.05
+        },
+        "qp_max_ms": null,
+        "max_temp_c": 42,
+        "min_voltage_dv": 50
+      },
+      "qp": {
+        "schema": "so101_v355_batch_summary",
+        "group_name": "01_target_xy_qp",
+        "controllers": [
+          "qp"
+        ],
+        "total_trials": 5,
+        "visual_success_count": 5,
+        "visual_success_rate": 1.0,
+        "human_success_count": 5,
+        "human_success_rate": 1.0,
+        "returned_home_count": 5,
+        "returned_home_rate": 1.0,
+        "milestones": {
+          "grasp_started": 5,
+          "lift": 5,
+          "transfer": 5,
+          "release_proxy": 5,
+          "place": 5
+        },
+        "place_xy_error_mm_all": {
+          "count": 5,
+          "mean": 2.576,
+          "std": 1.587,
+          "median": 2.05,
+          "min": 0.4,
+          "max": 4.9
+        },
+        "place_xy_error_mm_success": {
+          "count": 5,
+          "mean": 2.576,
+          "std": 1.587,
+          "median": 2.05,
+          "min": 0.4,
+          "max": 4.9
+        },
+        "home_error_mm": {
+          "count": 5,
+          "mean": 1.734,
+          "std": 0.398,
+          "median": 1.84,
+          "min": 0.97,
+          "max": 2.08
+        },
+        "policy_cycles_success": {
+          "count": 5,
+          "mean": 140.4,
+          "std": 8.212,
+          "median": 142.0,
+          "min": 130.0,
+          "max": 151.0
+        },
+        "episode_duration_s_success": {
+          "count": 5,
+          "mean": 17.388,
+          "std": 0.986,
+          "median": 17.59,
+          "min": 16.1,
+          "max": 18.69
+        },
+        "qp_max_ms": {
+          "count": 5,
+          "mean": 1.08,
+          "std": 0.087,
+          "median": 1.08,
+          "min": 0.968,
+          "max": 1.214
+        },
+        "max_temp_c": 29,
+        "min_voltage_dv": 40
+      }
+    }
+  },
+  "02_mass_friction": {
+    "suite_key": "02_mass_friction",
+    "suite_label": "Mass & Friction",
+    "groups": [
+      "dls_mass_friction",
+      "qp_mass_friction"
+    ],
+    "controllers": {
+      "dls": {
+        "schema": "so101_v355_batch_summary",
+        "group_name": "02_mass_friction_dls",
+        "controllers": [
+          "dls"
+        ],
+        "total_trials": 5,
+        "visual_success_count": 4,
+        "visual_success_rate": 0.8,
+        "human_success_count": 4,
+        "human_success_rate": 0.8,
+        "returned_home_count": 5,
+        "returned_home_rate": 1.0,
+        "milestones": {
+          "grasp_started": 5,
+          "lift": 5,
+          "transfer": 5,
+          "release_proxy": 4,
+          "place": 4
+        },
+        "place_xy_error_mm_all": {
+          "count": 5,
+          "mean": 15.388,
+          "std": 27.933,
+          "median": 2.1,
+          "min": 0.16,
+          "max": 71.23
+        },
+        "place_xy_error_mm_success": {
+          "count": 4,
+          "mean": 1.428,
+          "std": 0.923,
+          "median": 1.53,
+          "min": 0.16,
+          "max": 2.49
+        },
+        "home_error_mm": {
+          "count": 5,
+          "mean": 1.674,
+          "std": 0.304,
+          "median": 1.74,
+          "min": 1.13,
+          "max": 2.05
+        },
+        "policy_cycles_success": {
+          "count": 4,
+          "mean": 133.25,
+          "std": 2.861,
+          "median": 132.0,
+          "min": 131.0,
+          "max": 138.0
+        },
+        "episode_duration_s_success": {
+          "count": 4,
+          "mean": 16.507,
+          "std": 0.39,
+          "median": 16.345,
+          "min": 16.19,
+          "max": 17.15
+        },
+        "qp_max_ms": null,
+        "max_temp_c": 44,
+        "min_voltage_dv": 43
+      },
+      "qp": {
+        "schema": "so101_v355_batch_summary",
+        "group_name": "02_mass_friction_qp",
+        "controllers": [
+          "qp"
+        ],
+        "total_trials": 5,
+        "visual_success_count": 5,
+        "visual_success_rate": 1.0,
+        "human_success_count": 5,
+        "human_success_rate": 1.0,
+        "returned_home_count": 5,
+        "returned_home_rate": 1.0,
+        "milestones": {
+          "grasp_started": 5,
+          "lift": 5,
+          "transfer": 5,
+          "release_proxy": 5,
+          "place": 5
+        },
+        "place_xy_error_mm_all": {
+          "count": 5,
+          "mean": 4.234,
+          "std": 1.639,
+          "median": 3.93,
+          "min": 2.51,
+          "max": 7.22
+        },
+        "place_xy_error_mm_success": {
+          "count": 5,
+          "mean": 4.234,
+          "std": 1.639,
+          "median": 3.93,
+          "min": 2.51,
+          "max": 7.22
+        },
+        "home_error_mm": {
+          "count": 5,
+          "mean": 1.906,
+          "std": 0.132,
+          "median": 1.87,
+          "min": 1.73,
+          "max": 2.12
+        },
+        "policy_cycles_success": {
+          "count": 5,
+          "mean": 132.8,
+          "std": 5.418,
+          "median": 132.0,
+          "min": 124.0,
+          "max": 139.0
+        },
+        "episode_duration_s_success": {
+          "count": 5,
+          "mean": 16.41,
+          "std": 0.675,
+          "median": 16.31,
+          "min": 15.31,
+          "max": 17.15
+        },
+        "qp_max_ms": {
+          "count": 5,
+          "mean": 1.147,
+          "std": 0.261,
+          "median": 1.024,
+          "min": 0.868,
+          "max": 1.594
+        },
+        "max_temp_c": 38,
+        "min_voltage_dv": 41
+      }
+    }
+  },
+  "03_latency": {
+    "suite_key": "03_latency",
+    "suite_label": "Control Delay (100 ms)",
+    "groups": [
+      "dls_latency",
+      "qp_latency"
+    ],
+    "controllers": {
+      "dls": {
+        "schema": "so101_v355_batch_summary",
+        "group_name": "03_latency_dls",
+        "controllers": [
+          "dls"
+        ],
+        "total_trials": 5,
+        "visual_success_count": 4,
+        "visual_success_rate": 0.8,
+        "human_success_count": 4,
+        "human_success_rate": 0.8,
+        "returned_home_count": 5,
+        "returned_home_rate": 1.0,
+        "milestones": {
+          "grasp_started": 5,
+          "lift": 5,
+          "transfer": 5,
+          "release_proxy": 4,
+          "place": 4
+        },
+        "place_xy_error_mm_all": {
+          "count": 5,
+          "mean": 18.632,
+          "std": 23.612,
+          "median": 4.31,
+          "min": 2.86,
+          "max": 64.52
+        },
+        "place_xy_error_mm_success": {
+          "count": 4,
+          "mean": 7.16,
+          "std": 6.233,
+          "median": 3.93,
+          "min": 2.86,
+          "max": 17.92
+        },
+        "home_error_mm": {
+          "count": 5,
+          "mean": 1.206,
+          "std": 0.366,
+          "median": 1.17,
+          "min": 0.69,
+          "max": 1.82
+        },
+        "policy_cycles_success": {
+          "count": 4,
+          "mean": 145.5,
+          "std": 7.159,
+          "median": 143.0,
+          "min": 139.0,
+          "max": 157.0
+        },
+        "episode_duration_s_success": {
+          "count": 4,
+          "mean": 18.02,
+          "std": 0.876,
+          "median": 17.715,
+          "min": 17.24,
+          "max": 19.41
+        },
+        "qp_max_ms": null,
+        "max_temp_c": 44,
+        "min_voltage_dv": 46
+      },
+      "qp": {
+        "schema": "so101_v355_batch_summary",
+        "group_name": "03_latency_qp",
+        "controllers": [
+          "qp"
+        ],
+        "total_trials": 5,
+        "visual_success_count": 5,
+        "visual_success_rate": 1.0,
+        "human_success_count": 5,
+        "human_success_rate": 1.0,
+        "returned_home_count": 5,
+        "returned_home_rate": 1.0,
+        "milestones": {
+          "grasp_started": 5,
+          "lift": 5,
+          "transfer": 5,
+          "release_proxy": 5,
+          "place": 5
+        },
+        "place_xy_error_mm_all": {
+          "count": 5,
+          "mean": 4.808,
+          "std": 2.552,
+          "median": 4.64,
+          "min": 1.85,
+          "max": 8.95
+        },
+        "place_xy_error_mm_success": {
+          "count": 5,
+          "mean": 4.808,
+          "std": 2.552,
+          "median": 4.64,
+          "min": 1.85,
+          "max": 8.95
+        },
+        "home_error_mm": {
+          "count": 5,
+          "mean": 1.718,
+          "std": 0.401,
+          "median": 1.78,
+          "min": 1.29,
+          "max": 2.36
+        },
+        "policy_cycles_success": {
+          "count": 5,
+          "mean": 136.4,
+          "std": 5.238,
+          "median": 135.0,
+          "min": 130.0,
+          "max": 143.0
+        },
+        "episode_duration_s_success": {
+          "count": 5,
+          "mean": 16.856,
+          "std": 0.619,
+          "median": 16.75,
+          "min": 16.08,
+          "max": 17.64
+        },
+        "qp_max_ms": {
+          "count": 5,
+          "mean": 1.059,
+          "std": 0.135,
+          "median": 1.005,
+          "min": 0.884,
+          "max": 1.252
+        },
+        "max_temp_c": 34,
+        "min_voltage_dv": 46
+      }
+    }
+  },
+  "04_object_xy": {
+    "suite_key": "04_object_xy",
+    "suite_label": "Object Initial XY",
+    "groups": [
+      "dls_object_xy",
+      "qp_object_xy"
+    ],
+    "controllers": {
+      "dls": {
+        "schema": "so101_v355_batch_summary",
+        "group_name": "04_object_xy_dls",
+        "controllers": [
+          "dls"
+        ],
+        "total_trials": 5,
+        "visual_success_count": 3,
+        "visual_success_rate": 0.6,
+        "human_success_count": 3,
+        "human_success_rate": 0.6,
+        "returned_home_count": 5,
+        "returned_home_rate": 1.0,
+        "milestones": {
+          "grasp_started": 3,
+          "lift": 3,
+          "transfer": 3,
+          "release_proxy": 3,
+          "place": 3
+        },
+        "place_xy_error_mm_all": {
+          "count": 5,
+          "mean": 27.208,
+          "std": 28.604,
+          "median": 6.42,
+          "min": 2.11,
+          "max": 62.68
+        },
+        "place_xy_error_mm_success": {
+          "count": 3,
+          "mean": 3.883,
+          "std": 1.84,
+          "median": 3.12,
+          "min": 2.11,
+          "max": 6.42
+        },
+        "home_error_mm": {
+          "count": 5,
+          "mean": 1.24,
+          "std": 0.395,
+          "median": 1.31,
+          "min": 0.69,
+          "max": 1.71
+        },
+        "policy_cycles_success": {
+          "count": 3,
+          "mean": 248.333,
+          "std": 126.339,
+          "median": 160.0,
+          "min": 158.0,
+          "max": 427.0
+        },
+        "episode_duration_s_success": {
+          "count": 3,
+          "mean": 30.733,
+          "std": 15.618,
+          "median": 19.77,
+          "min": 19.61,
+          "max": 52.82
+        },
+        "qp_max_ms": null,
+        "max_temp_c": 31,
+        "min_voltage_dv": 50
+      },
+      "qp": {
+        "schema": "so101_v355_batch_summary",
+        "group_name": "04_object_xy_qp",
+        "controllers": [
+          "qp"
+        ],
+        "total_trials": 5,
+        "visual_success_count": 5,
+        "visual_success_rate": 1.0,
+        "human_success_count": 5,
+        "human_success_rate": 1.0,
+        "returned_home_count": 5,
+        "returned_home_rate": 1.0,
+        "milestones": {
+          "grasp_started": 5,
+          "lift": 5,
+          "transfer": 5,
+          "release_proxy": 5,
+          "place": 5
+        },
+        "place_xy_error_mm_all": {
+          "count": 5,
+          "mean": 6.188,
+          "std": 2.727,
+          "median": 4.22,
+          "min": 3.75,
+          "max": 9.71
+        },
+        "place_xy_error_mm_success": {
+          "count": 5,
+          "mean": 6.188,
+          "std": 2.727,
+          "median": 4.22,
+          "min": 3.75,
+          "max": 9.71
+        },
+        "home_error_mm": {
+          "count": 5,
+          "mean": 1.51,
+          "std": 0.293,
+          "median": 1.54,
+          "min": 1.1,
+          "max": 1.97
+        },
+        "policy_cycles_success": {
+          "count": 5,
+          "mean": 130.0,
+          "std": 4.243,
+          "median": 130.0,
+          "min": 124.0,
+          "max": 136.0
+        },
+        "episode_duration_s_success": {
+          "count": 5,
+          "mean": 16.12,
+          "std": 0.535,
+          "median": 16.07,
+          "min": 15.36,
+          "max": 16.89
+        },
+        "qp_max_ms": {
+          "count": 5,
+          "mean": 1.101,
+          "std": 0.224,
+          "median": 0.961,
+          "min": 0.872,
+          "max": 1.466
+        },
+        "max_temp_c": 31,
+        "min_voltage_dv": 47
+      }
+    }
+  },
+  "robustness_all": {
+    "suite_key": "robustness_all",
+    "suite_label": "Robustness Overall (4 Suites)",
+    "controllers": {
+      "dls": {
+        "schema": "so101_v355_batch_summary",
+        "group_name": "robustness_all_dls",
+        "controllers": [
+          "dls"
+        ],
+        "total_trials": 20,
+        "visual_success_count": 16,
+        "visual_success_rate": 0.8,
+        "human_success_count": 16,
+        "human_success_rate": 0.8,
+        "returned_home_count": 20,
+        "returned_home_rate": 1.0,
+        "milestones": {
+          "grasp_started": 18,
+          "lift": 18,
+          "transfer": 18,
+          "release_proxy": 16,
+          "place": 16
+        },
+        "place_xy_error_mm_all": {
+          "count": 20,
+          "mean": 16.285,
+          "std": 24.685,
+          "median": 4.0,
+          "min": 0.16,
+          "max": 71.23
+        },
+        "place_xy_error_mm_success": {
+          "count": 16,
+          "mean": 4.098,
+          "std": 3.95,
+          "median": 3.335,
+          "min": 0.16,
+          "max": 17.92
+        },
+        "home_error_mm": {
+          "count": 20,
+          "mean": 1.361,
+          "std": 0.396,
+          "median": 1.34,
+          "min": 0.69,
+          "max": 2.05
+        },
+        "policy_cycles_success": {
+          "count": 16,
+          "mean": 158.688,
+          "std": 70.118,
+          "median": 138.5,
+          "min": 125.0,
+          "max": 427.0
+        },
+        "episode_duration_s_success": {
+          "count": 16,
+          "mean": 19.64,
+          "std": 8.672,
+          "median": 17.195,
+          "min": 15.41,
+          "max": 52.82
+        },
+        "qp_max_ms": null,
+        "max_temp_c": 44,
+        "min_voltage_dv": 43
+      },
+      "qp": {
+        "schema": "so101_v355_batch_summary",
+        "group_name": "robustness_all_qp",
+        "controllers": [
+          "qp"
+        ],
+        "total_trials": 20,
+        "visual_success_count": 20,
+        "visual_success_rate": 1.0,
+        "human_success_count": 20,
+        "human_success_rate": 1.0,
+        "returned_home_count": 20,
+        "returned_home_rate": 1.0,
+        "milestones": {
+          "grasp_started": 20,
+          "lift": 20,
+          "transfer": 20,
+          "release_proxy": 20,
+          "place": 20
+        },
+        "place_xy_error_mm_all": {
+          "count": 20,
+          "mean": 4.452,
+          "std": 2.543,
+          "median": 3.93,
+          "min": 0.4,
+          "max": 9.71
+        },
+        "place_xy_error_mm_success": {
+          "count": 20,
+          "mean": 4.452,
+          "std": 2.543,
+          "median": 3.93,
+          "min": 0.4,
+          "max": 9.71
+        },
+        "home_error_mm": {
+          "count": 20,
+          "mean": 1.717,
+          "std": 0.354,
+          "median": 1.81,
+          "min": 0.97,
+          "max": 2.36
+        },
+        "policy_cycles_success": {
+          "count": 20,
+          "mean": 134.9,
+          "std": 7.127,
+          "median": 132.5,
+          "min": 124.0,
+          "max": 151.0
+        },
+        "episode_duration_s_success": {
+          "count": 20,
+          "mean": 16.693,
+          "std": 0.868,
+          "median": 16.465,
+          "min": 15.31,
+          "max": 18.69
+        },
+        "qp_max_ms": {
+          "count": 20,
+          "mean": 1.097,
+          "std": 0.192,
+          "median": 1.016,
+          "min": 0.868,
+          "max": 1.594
+        },
+        "max_temp_c": 38,
+        "min_voltage_dv": 40
+      }
+    }
+  },
+  "grand_total": {
+    "suite_key": "grand_total",
+    "suite_label": "Grand Total (All Real Trials)",
+    "controllers": {
+      "dls": {
+        "schema": "so101_v355_batch_summary",
+        "group_name": "grand_total_dls",
+        "controllers": [
+          "dls"
+        ],
+        "total_trials": 40,
+        "visual_success_count": 35,
+        "visual_success_rate": 0.875,
+        "human_success_count": 35,
+        "human_success_rate": 0.875,
+        "returned_home_count": 40,
+        "returned_home_rate": 1.0,
+        "milestones": {
+          "grasp_started": 38,
+          "lift": 38,
+          "transfer": 38,
+          "release_proxy": 35,
+          "place": 35
+        },
+        "place_xy_error_mm_all": {
+          "count": 40,
+          "mean": 12.404,
+          "std": 22.335,
+          "median": 4.055,
+          "min": 0.16,
+          "max": 90.84
+        },
+        "place_xy_error_mm_success": {
+          "count": 35,
+          "mean": 4.148,
+          "std": 2.829,
+          "median": 3.86,
+          "min": 0.16,
+          "max": 17.92
+        },
+        "home_error_mm": {
+          "count": 40,
+          "mean": 1.724,
+          "std": 1.389,
+          "median": 1.34,
+          "min": 0.5,
+          "max": 7.02
+        },
+        "policy_cycles_success": {
+          "count": 35,
+          "mean": 158.2,
+          "std": 65.273,
+          "median": 146.0,
+          "min": 125.0,
+          "max": 427.0
+        },
+        "episode_duration_s_success": {
+          "count": 35,
+          "mean": 19.395,
+          "std": 8.149,
+          "median": 17.72,
+          "min": 15.07,
+          "max": 52.82
+        },
+        "qp_max_ms": null,
+        "max_temp_c": 49,
+        "min_voltage_dv": 40
+      },
+      "qp": {
+        "schema": "so101_v355_batch_summary",
+        "group_name": "grand_total_qp",
+        "controllers": [
+          "qp"
+        ],
+        "total_trials": 40,
+        "visual_success_count": 40,
+        "visual_success_rate": 1.0,
+        "human_success_count": 40,
+        "human_success_rate": 1.0,
+        "returned_home_count": 40,
+        "returned_home_rate": 1.0,
+        "milestones": {
+          "grasp_started": 40,
+          "lift": 40,
+          "transfer": 40,
+          "release_proxy": 40,
+          "place": 40
+        },
+        "place_xy_error_mm_all": {
+          "count": 40,
+          "mean": 4.755,
+          "std": 2.501,
+          "median": 4.145,
+          "min": 0.4,
+          "max": 11.67
+        },
+        "place_xy_error_mm_success": {
+          "count": 40,
+          "mean": 4.755,
+          "std": 2.501,
+          "median": 4.145,
+          "min": 0.4,
+          "max": 11.67
+        },
+        "home_error_mm": {
+          "count": 40,
+          "mean": 1.594,
+          "std": 0.501,
+          "median": 1.68,
+          "min": 0.3,
+          "max": 2.6
+        },
+        "policy_cycles_success": {
+          "count": 40,
+          "mean": 134.15,
+          "std": 7.841,
+          "median": 133.0,
+          "min": 121.0,
+          "max": 151.0
+        },
+        "episode_duration_s_success": {
+          "count": 40,
+          "mean": 16.444,
+          "std": 1.141,
+          "median": 16.475,
+          "min": 14.33,
+          "max": 19.04
+        },
+        "qp_max_ms": {
+          "count": 40,
+          "mean": 1.209,
+          "std": 0.398,
+          "median": 1.091,
+          "min": 0.868,
+          "max": 2.878
+        },
+        "max_temp_c": 46,
+        "min_voltage_dv": 40
+      }
+    }
+  }
+}

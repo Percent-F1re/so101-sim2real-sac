@@ -1,0 +1,164 @@
+{
+  "camera": "wrist",
+  "capture": {
+    "camera": "wrist",
+    "device": "/dev/video0",
+    "image_size_wh": [
+      640,
+      480
+    ],
+    "requested_fps": 30,
+    "reported_fps": 30.0,
+    "mjpg_requested": true,
+    "opencv_version": "4.13.0",
+    "time_unix": 1797235783.530942
+  },
+  "image_size_wh": [
+    640,
+    480
+  ],
+  "pattern_inner_corners": [
+    9,
+    6
+  ],
+  "square_mm": 12.0,
+  "camera_matrix": [
+    [
+      522.3590554281682,
+      0.0,
+      279.17936829749686
+    ],
+    [
+      0.0,
+      518.4134470962543,
+      271.28419198413314
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "distortion_coefficients": [
+    -0.06669700023577078,
+    0.1480041498468201,
+    0.0022127941934412493,
+    -0.018584997934556466,
+    0.0
+  ],
+  "distortion_model": "opencv_pinhole_5",
+  "fit_flags": [
+    "CALIB_FIX_K3"
+  ],
+  "rms_px": 1.04532028980345,
+  "per_view_rms_px": [
+    0.25539126992225647,
+    0.3894243538379669,
+    0.2518889904022217,
+    0.2792133092880249,
+    0.252569317817688,
+    0.16553829610347748,
+    0.22637274861335754,
+    0.7567060589790344,
+    0.7570297718048096,
+    0.672329306602478,
+    0.6096780300140381,
+    1.0529905557632446,
+    0.7856506109237671,
+    1.3187371492385864,
+    0.6670872569084167,
+    1.103684663772583,
+    0.9100554585456848,
+    1.2987245321273804,
+    1.0188993215560913,
+    1.8157862424850464,
+    1.485454797744751,
+    1.475946307182312,
+    1.703497290611267,
+    1.3364759683609009,
+    1.6451524496078491,
+    2.0794103145599365,
+    0.7338826656341553,
+    0.5635707378387451,
+    1.0895026922225952,
+    0.41179558634757996,
+    0.4239676892757416,
+    0.47180241346359253,
+    1.9213392734527588,
+    0.5411846041679382
+  ],
+  "max_view_rms_px": 2.0794103145599365,
+  "num_views": 34,
+  "used_images": [
+    "wrist_01/view_001.png",
+    "wrist_01/view_002.png",
+    "wrist_01/view_003.png",
+    "wrist_01/view_005.png",
+    "wrist_01/view_006.png",
+    "wrist_01/view_007.png",
+    "wrist_01/view_008.png",
+    "wrist_01/view_009.png",
+    "wrist_01/view_010.png",
+    "wrist_01/view_011.png",
+    "wrist_01/view_012.png",
+    "wrist_01/view_013.png",
+    "wrist_01/view_014.png",
+    "wrist_01/view_015.png",
+    "wrist_01/view_016.png",
+    "wrist_01/view_018.png",
+    "wrist_01/view_019.png",
+    "wrist_01/view_020.png",
+    "wrist_01/view_021.png",
+    "wrist_01/view_022.png",
+    "wrist_02/view_001.png",
+    "wrist_02/view_002.png",
+    "wrist_02/view_003.png",
+    "wrist_02/view_004.png",
+    "wrist_02/view_005.png",
+    "wrist_02/view_006.png",
+    "wrist_02/view_007.png",
+    "wrist_02/view_008.png",
+    "wrist_02/view_010.png",
+    "wrist_02/view_011.png",
+    "wrist_02/view_012.png",
+    "wrist_02/view_013.png",
+    "wrist_02/view_014.png",
+    "wrist_02/view_015.png"
+  ],
+  "rejected_images": [
+    "wrist_01/view_004.png",
+    "wrist_01/view_017.png",
+    "wrist_02/view_009.png"
+  ],
+  "corner_coverage_xy_min": [
+    0.3429973840713501,
+    0.03936689297358195
+  ],
+  "corner_coverage_xy_max": [
+    0.9598962783813476,
+    0.9335805257161458
+  ],
+  "board_center_span_xy": [
+    0.3838137149810791,
+    0.5902016003926596
+  ],
+  "source_capture_groups": [
+    "wrist_01",
+    "wrist_02"
+  ],
+  "opencv_version": "4.13.0",
+  "intrinsic_candidate_only": true,
+  "hardware_motion_authorized": false,
+  "validation": {
+    "held_out_corner_rms_px": 1.088394284248352,
+    "num_views": 34,
+    "fold_fx_range_px": [
+      501.173946098543,
+      543.0717962445887
+    ],
+    "fold_fy_range_px": [
+      496.9518915259695,
+      538.2550146097725
+    ]
+  }
+}

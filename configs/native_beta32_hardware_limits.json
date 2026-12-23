@@ -1,0 +1,6 @@
+{
+  "schema": "so101_native_hardware_limits_v2",
+  "voltage_min_raw": 40,
+  "voltage_max_raw": 54,
+  "temperature_max_c": 50
+}

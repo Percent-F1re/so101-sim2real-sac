@@ -1,0 +1,100 @@
+{
+  "schema": "so101-gripper-candidate-v302",
+  "status": "offline_candidate",
+  "hardware_motion_authorized": false,
+  "pad_state": "installed_user_latest_report_unconfirmed_at_capture",
+  "measurement_reference": "same effective grasp depth assumed; not independently verified against simulator nominal fingertip reference",
+  "feedback_unit": "lerobot_reported_coordinate",
+  "source_zip_sha256": "0a569a94c8d2e94662bda358ab0803a65501884258bcd1d775c85e5ff2f533a1",
+  "source_calibration_sha256": "28747cbcf34561ba46cb883d0293de90d1cda581772bf7829a5d91a02f68db02",
+  "source_calibration_note": "V301 recalibration file; not independently tied to V302 capture",
+  "arm_joint_candidate": {
+    "names": [
+      "shoulder_pan",
+      "shoulder_lift",
+      "elbow_flex",
+      "wrist_flex",
+      "wrist_roll"
+    ],
+    "signs": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "offset_deg": [
+      0,
+      0,
+      0,
+      0,
+      -90
+    ],
+    "status": "user_visual_checks_only"
+  },
+  "knots": [
+    {
+      "feedback": 7.639366827253957,
+      "gap_mm": 10,
+      "samples": 100,
+      "feedback_ptp": 0.0,
+      "read_ms_p95": 2.590126040013274,
+      "source": "real_v302_gripper/grip_01.jsonl",
+      "sha256": "fdc18a51330593ffef682774fb9c3bf943796438923364642aaad30549b29f82"
+    },
+    {
+      "feedback": 18.031658637302133,
+      "gap_mm": 27,
+      "samples": 100,
+      "feedback_ptp": 0.0,
+      "read_ms_p95": 2.3912317410577084,
+      "source": "real_v302_gripper/grip_02.jsonl",
+      "sha256": "909543d4652f30e4860e7b6da905f317e03aa9441a062f6d8805b0a08cec4163"
+    },
+    {
+      "feedback": 26.90984170681349,
+      "gap_mm": 42,
+      "samples": 100,
+      "feedback_ptp": 0.0,
+      "read_ms_p95": 2.402914594131289,
+      "source": "real_v302_gripper/grip_03.jsonl",
+      "sha256": "ddd40ce374707853baa7a201b61a505c15ec89632a836d9effbe7539ddf61bf3"
+    },
+    {
+      "feedback": 28.836889194769444,
+      "gap_mm": 46,
+      "samples": 100,
+      "feedback_ptp": 0.0,
+      "read_ms_p95": 2.1688520020688884,
+      "source": "real_v302_gripper/grip_04.jsonl",
+      "sha256": "d867693aab41b5647612845b41c25013e3a1822b25339be9052a784385823cf0"
+    },
+    {
+      "feedback": 32.48451479697178,
+      "gap_mm": 52,
+      "samples": 100,
+      "feedback_ptp": 0.0,
+      "read_ms_p95": 2.413114997034427,
+      "source": "real_v302_gripper/grip_05.jsonl",
+      "sha256": "36f83b424289697055bc43c31732c59554a6df76be155db0e778a1bae304f06e"
+    },
+    {
+      "feedback": 39.22918100481762,
+      "gap_mm": 64,
+      "samples": 100,
+      "feedback_ptp": 0.0,
+      "read_ms_p95": 2.165550002246164,
+      "source": "real_v302_gripper/grip_06.jsonl",
+      "sha256": "2f55d79d3c8bd90a348e15e5aea3451ec7213a0be3e251c3cba6fb07300f7cd3"
+    },
+    {
+      "feedback": 46.31796283551273,
+      "gap_mm": 76,
+      "samples": 100,
+      "feedback_ptp": 0.0,
+      "read_ms_p95": 2.3469826897780877,
+      "source": "real_v302_gripper/grip_07.jsonl",
+      "sha256": "e73063d5d6b96c69d8241514b0d63a1690b3100d9202df2791845cd4b23240a5"
+    }
+  ]
+}

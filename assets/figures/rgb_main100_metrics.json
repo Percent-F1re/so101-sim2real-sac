@@ -1,0 +1,32 @@
+{
+  "checkpoint_sha256": "ce2d5c2c54c5a4b78d32d62d59652063234edaed78566902710373039e8172a6",
+  "scene_sha256": "71ca921809c0b6fba80999b9b1a13a0b8c67dbd225fa8df1ade2eb97fe1a04bd",
+  "seeds": [
+    62000,
+    62099
+  ],
+  "dls": {
+    "success": 97,
+    "safe_return": 97,
+    "mean_xy_mm": 8.687218676606983,
+    "table_contact_flags": 11
+  },
+  "qp": {
+    "success": 100,
+    "safe_return": 100,
+    "mean_xy_mm": 8.97612216196519,
+    "table_contact_flags": 0
+  },
+  "mcnemar_exact_p": 0.25,
+  "common_safe_pairs": 97,
+  "mean_full_sim_s_dls": 10.770721649484535,
+  "mean_full_sim_s_qp": 10.374845360824743,
+  "qp_faster_pairs": 97,
+  "full_time_exact_sign_p": 1.262177448353619e-29,
+  "qp_calls": 516640,
+  "qp_mean_ms": 0.411266270830746,
+  "qp_peak_ms": 11.167329999807407,
+  "qp_episodes_peak_over_2ms": 26,
+  "qp_measured_outside_calls": 0,
+  "qp_max_command_speed_rad_s": 0.21498210523573902
+}

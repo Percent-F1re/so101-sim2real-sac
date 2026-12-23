@@ -1,0 +1,19 @@
+# V1.2: additive simulation requirements for existing Linux/WSL2 lerobot-sim.
+# First clone your working editable LeRobot 0.7.1 environment (Python 3.12).
+# Reference checkout: 56d1c5b1829bb3f06e719f1bd80441bb117de77d.
+# Do NOT reinstall LeRobot or mix with requirements.txt. Do not use --upgrade.
+# Check pip --dry-run, pip check and imports; transitive binary deps may differ.
+# Keep the existing compatible torch/torchvision pair; no torch downgrade.
+numpy==2.2.6
+mujoco==3.9.0
+gymnasium>=1.1.1,<2
+stable-baselines3==2.9.2
+torch>=2.2
+opencv-python-headless>=4.9,<4.13
+matplotlib>=3.8
+scipy>=1.10,<2
+placo==0.9.15
+# Keep LeRobot v0.7.1's documented URDF/TinyXML ABI range.
+cmeel-urdfdom>=4,<5
+cmeel-tinyxml2<11
+# LeRobot 0.7.1 must already be installed; the bridge checks its version.

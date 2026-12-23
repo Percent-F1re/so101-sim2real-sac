@@ -1,0 +1,175 @@
+{
+  "stage": "inverse_kinematics",
+  "error": "QPError: Problem: Infeasible QP (check your hard inequality constraints)",
+  "successful_calls": 760,
+  "settings": {
+    "controller": "qp",
+    "qp_backend": "lerobot_placo",
+    "lerobot_version": "0.7.1",
+    "placo_version": "0.9.15",
+    "qp_class": "lerobot.model.kinematics.RobotKinematics",
+    "qp_source_sha256": "0acd76ddcb477dafdab35c3233b5b5d64a9803fe05d00d705960053761cc69ee",
+    "urdf_sha256": "4f34e3995c53b01c86de0b3f1a3a32ad1401323a8587a7c1ceb246df9c9ca4db",
+    "qp_position_weight": 1.0,
+    "qp_orientation_weight": 0.01,
+    "qp_kp": 5.0,
+    "qp_kyaw": 5.0,
+    "qp_kr": 3.0,
+    "qp_dt_s": 0.002,
+    "qp_max_iters": 1,
+    "fk_max_error_mm": 2.0563608472603306e-13,
+    "fk_max_angle_deg": 5.758158299363094e-14
+  },
+  "joint_names": [
+    "shoulder_pan",
+    "shoulder_lift",
+    "elbow_flex",
+    "wrist_flex",
+    "wrist_roll"
+  ],
+  "dt_s": 0.002,
+  "speed_rad_s": 0.8,
+  "q_measured_rad": [
+    -0.04645304820788743,
+    -1.277574377086367,
+    -1.29107002722373,
+    -1.659964205546161,
+    1.5824010259698502
+  ],
+  "qlo_rad": [
+    -1.91986,
+    -1.74533,
+    -1.69,
+    -1.65806,
+    -2.74385
+  ],
+  "qhi_rad": [
+    1.91986,
+    1.74533,
+    1.69,
+    1.65806,
+    2.84121
+  ],
+  "q_cmd_rad": [
+    -0.04642826073646963,
+    -1.2776899522909297,
+    -1.2849814980124472,
+    -1.6563134542868878,
+    1.5822896528240127
+  ],
+  "qvel_rad_s": [
+    0.0004842434750840849,
+    -0.6096361964778585,
+    1.0036414758820968,
+    -0.26613655465959796,
+    0.0029956444694299858
+  ],
+  "sim_time_s": 1.8700000000000014,
+  "reference_xyz": [
+    0.2384205134885767,
+    0.019600895612567303,
+    0.21638730122223682
+  ],
+  "axis": [
+    -0.38239099875453886,
+    -0.01806227041688649,
+    -0.9238240516780745
+  ],
+  "fk_pose": [
+    [
+      -0.013627130456751041,
+      0.8854014863691605,
+      -0.46462727992531505,
+      0.24248845238168076
+    ],
+    [
+      0.9997585019558312,
+      0.004052856597507408,
+      -0.021598891648240914,
+      0.019917877052202257
+    ],
+    [
+      -0.01724062303245211,
+      -0.4648094042601576,
+      -0.8852428924474746,
+      0.20950606616384088
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "target_pose": [
+    [
+      -0.01348228478921378,
+      0.8856549157630216,
+      -0.46414825021932227,
+      0.24244777299274972
+    ],
+    [
+      0.9997607484526764,
+      0.003943919011469677,
+      -0.02151491008986513,
+      0.019914707237805907
+    ],
+    [
+      -0.017224222775108513,
+      -0.4643272721773159,
+      -0.8854961944933286,
+      0.20957487851442483
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "solution_deg": null,
+  "weights": [
+    1.0,
+    0.01
+  ],
+  "gains": [
+    5.0,
+    5.0,
+    3.0
+  ],
+  "bounds": {
+    "delta_lower_rad": [
+      -0.0016,
+      -0.0016,
+      -0.0016,
+      0.0019042055461608864,
+      -0.0016
+    ],
+    "delta_upper_rad": [
+      0.0016,
+      0.0016,
+      0.0016,
+      0.0016,
+      0.0016
+    ],
+    "infeasible_joints": [
+      "wrist_flex"
+    ],
+    "measured_outside_rad": [
+      0.0,
+      0.0,
+      0.0,
+      0.0019042055461608864,
+      0.0
+    ]
+  },
+  "urdf": "<?xml version='1.0' encoding='utf-8'?>\n<robot name=\"so101_native_kinematics\">\n  <link name=\"world_anchor\" />\n  <link name=\"arm_base\" />\n  <joint name=\"world_to_base\" type=\"fixed\">\n    <parent link=\"world_anchor\" />\n    <child link=\"arm_base\" />\n    <origin xyz=\"0.46000000000000002 0 0.10000000000000001\" rpy=\"0 0 0\" />\n  </joint>\n  <link name=\"arm_link_1\" />\n  <joint name=\"shoulder_pan\" type=\"revolute\">\n    <parent link=\"arm_base\" />\n    <child link=\"arm_link_1\" />\n    <origin xyz=\"0.038835300000000003 -8.9765700000000002e-09 0.062399999999999997\" rpy=\"-3.1415926535897931 0 3.1415926535897931\" />\n    <axis xyz=\"0 0 1\" />\n    <limit lower=\"-1.91986\" upper=\"1.91986\" velocity=\"0.8\" effort=\"3.35\" />\n  </joint>\n  <link name=\"arm_link_2\" />\n  <joint name=\"shoulder_lift\" type=\"revolute\">\n    <parent link=\"arm_link_1\" />\n    <child link=\"arm_link_2\" />\n    <origin xyz=\"-0.030399200000000001 -0.0182778 -0.054199999999999998\" rpy=\"-1.5707963267948966 -1.5707963267948966 0\" />\n    <axis xyz=\"0 0 1\" />\n    <limit lower=\"-1.74533\" upper=\"1.74533\" velocity=\"0.8\" effort=\"3.35\" />\n  </joint>\n  <link name=\"arm_link_3\" />\n  <joint name=\"elbow_flex\" type=\"revolute\">\n    <parent link=\"arm_link_2\" />\n    <child link=\"arm_link_3\" />\n    <origin xyz=\"-0.11257 -0.028000000000000001 0\" rpy=\"0 0 1.5707963267948966\" />\n    <axis xyz=\"0 0 1\" />\n    <limit lower=\"-1.69\" upper=\"1.69\" velocity=\"0.8\" effort=\"3.35\" />\n  </joint>\n  <link name=\"arm_link_4\" />\n  <joint name=\"wrist_flex\" type=\"revolute\">\n    <parent link=\"arm_link_3\" />\n    <child link=\"arm_link_4\" />\n    <origin xyz=\"-0.13489999999999999 0.0051999999999999998 0\" rpy=\"0 0 -1.5707963267948966\" />\n    <axis xyz=\"0 0 1\" />\n    <limit lower=\"-1.65806\" upper=\"1.65806\" velocity=\"0.8\" effort=\"3.35\" />\n  </joint>\n  <link name=\"arm_link_5\" />\n  <joint name=\"wrist_roll\" type=\"revolute\">\n    <parent link=\"arm_link_4\" />\n    <child link=\"arm_link_5\" />\n    <origin xyz=\"0 -0.061100000000000002 0.018100000000000002\" rpy=\"1.5707963267948966 0.048679514853462003 3.1415926535897931\" />\n    <axis xyz=\"0 0 1\" />\n    <limit lower=\"-2.74385\" upper=\"2.84121\" velocity=\"0.8\" effort=\"3.35\" />\n  </joint>\n  <link name=\"so101_grasp_tcp\" />\n  <joint name=\"tcp_fixed\" type=\"fixed\">\n    <parent link=\"arm_link_5\" />\n    <child link=\"so101_grasp_tcp\" />\n    <origin xyz=\"0.032000000000000001 0 -0.090999999999999998\" rpy=\"3.1415926535897931 0 0\" />\n  </joint>\n</robot>",
+  "leg": 0,
+  "tick": 38,
+  "goal_xyz": [
+    0.2368301971152821,
+    0.019475608716485737,
+    0.22
+  ],
+  "seed": 60000
+}

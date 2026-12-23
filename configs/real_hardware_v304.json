@@ -1,0 +1,81 @@
+{
+  "schema": "so101-hardware-v304",
+  "hardware_motion_authorized": false,
+  "robot_id": "my_follower",
+  "port": "/dev/ttyACM0",
+  "calibration": {
+    "shoulder_pan": {
+      "id": 1,
+      "drive_mode": 0,
+      "homing_offset": -1936,
+      "range_min": 779,
+      "range_max": 3441
+    },
+    "shoulder_lift": {
+      "id": 2,
+      "drive_mode": 0,
+      "homing_offset": -1959,
+      "range_min": 897,
+      "range_max": 3263
+    },
+    "elbow_flex": {
+      "id": 3,
+      "drive_mode": 0,
+      "homing_offset": 1709,
+      "range_min": 866,
+      "range_max": 3077
+    },
+    "wrist_flex": {
+      "id": 4,
+      "drive_mode": 0,
+      "homing_offset": 827,
+      "range_min": 831,
+      "range_max": 3165
+    },
+    "wrist_roll": {
+      "id": 5,
+      "drive_mode": 0,
+      "homing_offset": 838,
+      "range_min": 0,
+      "range_max": 4095
+    },
+    "gripper": {
+      "id": 6,
+      "drive_mode": 0,
+      "homing_offset": -94,
+      "range_min": 2047,
+      "range_max": 3500
+    }
+  },
+  "scene_sha256": "3af8b05e12bd84c0b22bcfe13ac468ed89c8b5f69725485d2c873fd3d0fd3b90",
+  "checkpoint_sha256": "663038d0a04a8475e689e07fa775e434cbce013dcce4fc1ead8be38c32c1cd00",
+  "placement_mode": "off",
+  "rgb_release_experiment": "release-recovery",
+  "sim_limits_deg": [
+    [
+      -109.99987525598623,
+      109.99987525598623
+    ],
+    [
+      -100.00004285756798,
+      100.00004285756798
+    ],
+    [
+      -96.82986737710912,
+      96.82986737710912
+    ],
+    [
+      -94.99984017946129,
+      94.99984017946129
+    ],
+    [
+      -157.21102461697095,
+      162.78934171036462
+    ]
+  ],
+  "arm_mapping_status": "visual_candidate_only",
+  "tcp_status": "unverified",
+  "gripper_config": "configs/real_gripper_v302_candidate.json",
+  "pad_thickness_mm_each": 2,
+  "first_jog_joint": "wrist_roll"
+}

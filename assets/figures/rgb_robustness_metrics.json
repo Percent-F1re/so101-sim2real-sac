@@ -1,0 +1,115 @@
+{
+  "model_sha256": "ce2d5c2c54c5a4b78d32d62d59652063234edaed78566902710373039e8172a6",
+  "evidence": "Nominal archive + robustness summary only; no robustness pair audit or per-episode data supplied.",
+  "disturbed_only": {
+    "dls": {
+      "episodes": 700,
+      "unified_successes": 589,
+      "safe_full_returns": 588,
+      "tracking_loss_terminations": 32,
+      "false_online_successes": 3,
+      "return_attempts": 592,
+      "successful_returns": 591,
+      "return_jaw_contact_episodes": 0,
+      "mean_final_xy_mm": 12.803090330609692
+    },
+    "qp": {
+      "episodes": 700,
+      "unified_successes": 603,
+      "safe_full_returns": 599,
+      "tracking_loss_terminations": 28,
+      "false_online_successes": 1,
+      "return_attempts": 604,
+      "successful_returns": 600,
+      "return_jaw_contact_episodes": 0,
+      "mean_final_xy_mm": 12.10856823650794
+    }
+  },
+  "all_profiles": {
+    "dls": {
+      "episodes": 800,
+      "unified_successes": 686,
+      "safe_full_returns": 685,
+      "tracking_loss_terminations": 35,
+      "false_online_successes": 3,
+      "return_attempts": 689,
+      "successful_returns": 688,
+      "return_jaw_contact_episodes": 0,
+      "mean_final_xy_mm": 12.288606373859352
+    },
+    "qp": {
+      "episodes": 800,
+      "unified_successes": 703,
+      "safe_full_returns": 699,
+      "tracking_loss_terminations": 28,
+      "false_online_successes": 1,
+      "return_attempts": 704,
+      "successful_returns": 700,
+      "return_jaw_contact_episodes": 0,
+      "mean_final_xy_mm": 11.717012477190096
+    }
+  },
+  "qp_disturbed_only": {
+    "calls": 4190900,
+    "call_weighted_mean_ms": 0.39438064648692306,
+    "max_ms": 13.294500000483822
+  },
+  "profiles": [
+    {
+      "profile": "nominal",
+      "dls_unified_success": 0.97,
+      "qp_unified_success": 1.0,
+      "dls_safe_full_return": 0.97,
+      "qp_safe_full_return": 1.0
+    },
+    {
+      "profile": "mass",
+      "dls_unified_success": 0.99,
+      "qp_unified_success": 1.0,
+      "dls_safe_full_return": 0.99,
+      "qp_safe_full_return": 1.0
+    },
+    {
+      "profile": "friction",
+      "dls_unified_success": 0.99,
+      "qp_unified_success": 1.0,
+      "dls_safe_full_return": 0.99,
+      "qp_safe_full_return": 1.0
+    },
+    {
+      "profile": "object_xy",
+      "dls_unified_success": 0.61,
+      "qp_unified_success": 0.61,
+      "dls_safe_full_return": 0.61,
+      "qp_safe_full_return": 0.6
+    },
+    {
+      "profile": "target_xy",
+      "dls_unified_success": 0.9,
+      "qp_unified_success": 0.91,
+      "dls_safe_full_return": 0.89,
+      "qp_safe_full_return": 0.89
+    },
+    {
+      "profile": "latency",
+      "dls_unified_success": 0.75,
+      "qp_unified_success": 0.79,
+      "dls_safe_full_return": 0.75,
+      "qp_safe_full_return": 0.78
+    },
+    {
+      "profile": "combined_mild",
+      "dls_unified_success": 0.83,
+      "qp_unified_success": 0.9,
+      "dls_safe_full_return": 0.83,
+      "qp_safe_full_return": 0.9
+    },
+    {
+      "profile": "combined_hard",
+      "dls_unified_success": 0.82,
+      "qp_unified_success": 0.82,
+      "dls_safe_full_return": 0.82,
+      "qp_safe_full_return": 0.82
+    }
+  ]
+}

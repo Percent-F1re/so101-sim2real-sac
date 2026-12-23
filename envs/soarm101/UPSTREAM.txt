@@ -1,0 +1,4 @@
+Model source: https://github.com/TheRobotStudio/SO-ARM100
+Path: Simulation/SO101
+Commit: 141aea7bcac2744d92998e30268c413202a56f96
+Model license: Apache-2.0; see LICENSE.

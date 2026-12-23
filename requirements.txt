@@ -1,0 +1,8 @@
+numpy>=1.26,<3
+mujoco>=3.2,<4
+gymnasium>=0.29,<2
+stable-baselines3>=2.4,<3
+torch>=2.2
+opencv-python>=4.8,<5
+matplotlib>=3.8
+scipy>=1.10,<2

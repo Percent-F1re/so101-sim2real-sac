@@ -1,0 +1,21 @@
+{
+  "protocol": "legacy-rgb",
+  "episodes_per_controller": 100,
+  "seed_start": 62000,
+  "seed_end": 62099,
+  "profiles": [
+    "nominal"
+  ],
+  "compared_fields": [
+    "direction",
+    "initial_truth_xyz",
+    "initial_observed_xyz",
+    "disturbance"
+  ],
+  "paired_fields_match": true,
+  "mismatches": [],
+  "missing_initial_observations": [],
+  "initial_observations_complete": true,
+  "record_errors": [],
+  "scope": "Recorded initial fields only; not full simulator state. disturbance excludes outcome push_applied."
+}
